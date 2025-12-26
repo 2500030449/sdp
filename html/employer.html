@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employer Dashboard</title>
+  <style>
+     body { font-family: Arial; background: #fff8f2; padding: 20px; }
+    h1 { color: #ff6600; }
+    .form-box {
+      background: white; padding: 20px;
+      border-radius: 10px; width: 350px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    input, textarea, button {
+      width: 100%; margin: 10px 0;
+      padding: 10px; border-radius: 5px; border: 1px solid #ccc;
+    }
+    button { background: #ff6600; color: white; border: none; cursor: pointer; }
+  
+  </style>
+</head>
+<body>
+  <h1>Employer Dashboard</h1>
+  <div class="form-box">
+    <h3>Post a Job</h3>
+    <input type="text" placeholder="Job Title">
+    <input type="text" placeholder="Location">
+    <textarea placeholder="Job Description"></textarea>
+    <button onclick="postJob()">Post Job</button>
+  </div>
+
+  <script>
+    function postJob() {
+      alert("Job posted successfully!");
+    }
+  </script>
+</body>
+</html>

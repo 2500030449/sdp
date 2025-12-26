@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard</title>
+  <style>
+    body { font-family: Arial; background: #f4f9ff; padding: 20px; }
+    h1 { color: #007bff; }
+    .job-box {
+      background: white;
+      border: 1px solid #ccc;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    button {
+      background: #007bff; color: white; border: none;
+      padding: 8px 15px; border-radius: 5px; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome, Student!</h1>
+  <h3>Available Job Opportunities</h3>
+
+  <div class="job-box">
+    <h4>Software Engineer - Infosys</h4>
+    <p>Location: Hyderabad | Salary: ₹6 LPA</p>
+    <button onclick="apply()">Apply</button>
+  </div>
+
+  <div class="job-box">
+    <h4>Data Analyst - TCS</h4>
+    <p>Location: Bengaluru | Salary: ₹5 LPA</p>
+    <button onclick="apply()">Apply</button>
+  </div>
+
+  <script>
+    function apply() {
+      alert("Application submitted successfully!");
+    }
+  </script>
+</body>
+</html>
